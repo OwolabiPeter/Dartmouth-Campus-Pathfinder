@@ -1,1 +1,1 @@
-# Lab3-Dartmouth-Campus-Pathfinder
+# Dartmouth-Campus-Pathfinder
